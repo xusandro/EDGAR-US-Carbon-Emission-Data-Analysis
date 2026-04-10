@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.jupyter/
+
+# Large raw data — download from EDGAR (https://edgar.jrc.ec.europa.eu/)
+data/raw/
+data/processed/
+data/outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
