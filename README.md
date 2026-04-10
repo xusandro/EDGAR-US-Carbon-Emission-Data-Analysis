@@ -6,12 +6,36 @@ End-to-end analysis of CO₂ emission trends across 36 U.S. cities using EDGAR 2
 
 ---
 
+## Study Area
+
+![36 U.S. Cities](figures/US_36_Cities_Map.png)
+
+---
+
 ## Key Findings
 
 - **New York City** leads with ~96,000 ton/yr avg emission flux; **Anna Maria Island, FL** has the lowest at ~537 ton/yr.
 - Emission distributions are significantly non-normal across all 36 cities (AD, D'Agostino, KS tests all reject normality).
 - Transport and Buildings are the dominant sectors in most mid-to-large cities.
 - Von Mises distribution provides a better fit than normal for circular/seasonal emission patterns in NYC transport data.
+
+### Emission by Sector — All Cities
+
+![Long-Term Average Emission Flux by Sector](figures/City_Sector_Clustered_Bars.png)
+
+### Cross-Sector Correlation
+
+![City-Level Correlation Across Sector Pairs](figures/correlation_boxplot.png)
+
+### Statistical Distribution Testing (Power & Transport Sectors)
+
+![Anderson-Darling & D'Agostino Statistics](figures/statistics/Anderson_Darling_Dagostino_Statistics_Power+Transport.png)
+
+### NYC Transport — Distribution Fit & Seasonal Pattern
+
+| Distribution Fits | Von Mises Circular Fit |
+|:-:|:-:|
+| ![Distribution Fits](figures/new_york_transport/Distribution_Fits_Transport_New_York.png) | ![Circular Test](figures/new_york_transport/Circular_Test_Transportation_New_York.png) |
 
 ---
 
